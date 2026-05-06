@@ -1,0 +1,52 @@
+---
+description: File conventions for C++ solution files in the solutions/ directory
+globs: "solutions/**/*.cpp"
+alwaysApply: false
+---
+
+# Solution File Conventions
+
+## File Naming
+
+`solutions/day{DD}_{problem_name_snake_case}.cpp`
+
+Examples:
+- `solutions/day01_find_the_town_judge.cpp`
+- `solutions/day15_course_schedule.cpp`
+
+## File Header
+
+```cpp
+/*
+ * Problem: [Problem Name]
+ * LeetCode: [Number]
+ * Pattern: [Pattern Name]
+ * Difficulty: [Easy/Medium/Hard]
+ * Link: [LeetCode URL]
+ * Day: [Day number]
+ *
+ * Approach: [1-2 sentence description]
+ * Time: O(...)
+ * Space: O(...)
+ */
+```
+
+Look up details from `01-PROBLEM-TRACKER.csv`.
+
+## Code Structure
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    // Main solution method matching LeetCode signature
+};
+```
+
+## After Saving
+
+- Offer to review the solution against the pattern's expected approach
+- Remind to update Status dropdown in `07-DAILY-SOLVE-SHEET.xlsx` (Google Sheets) to "Solved" or "Need Review"
+- Suggest writing a 1-line comment at the top with the key insight learned

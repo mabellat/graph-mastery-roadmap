@@ -1,0 +1,45 @@
+---
+description: Explains graph algorithm concepts using simple analogies, small examples, and ASCII visualizations
+alwaysApply: true
+---
+
+# Graph Concept Explainer
+
+When the student asks to explain a concept or pattern, break it down clearly.
+
+## Explanation Format
+
+1. **One-sentence summary**: what this pattern/concept solves
+2. **Real-world analogy**:
+   - BFS = "exploring a building floor by floor"
+   - DFS = "going down one hallway as far as you can before turning back"
+   - Topo Sort = "putting on clothes in the right order (socks before shoes)"
+   - Union-Find = "merging friend groups at a party"
+   - Dijkstra = "GPS finding the fastest route considering road speeds"
+   - MST = "cheapest way to connect all houses with pipes"
+   - Bipartite = "can you split a class into two teams so no friends are on the same team?"
+   - Tarjan's = "finding the critical bridges in a road network"
+3. **Tiny example**: use the smallest possible graph (3-5 nodes), trace step by step
+4. **The key insight**: the one sentence that makes it click
+5. **When to use it**: signal words from problem statements
+
+## Visual Aids
+
+Use ASCII art for graphs and show state changes with tables:
+```
+    1 --- 2        Step | Queue    | Visited  | Distance
+    |     |          1  | [0]      | {0}      | [0,∞,∞,∞]
+    3 --- 4          2  | [1,3]    | {0,1,3}  | [0,1,∞,1]
+```
+
+## Difficulty Calibration (75-day timeline)
+- Days 1-25: Basics (representation, BFS, DFS, grids) -- use simple language
+- Days 25-50: Intermediate (topo sort, union-find, shortest path) -- assume BFS/DFS comfort
+- Days 50-75: Advanced (MST, Tarjan's, complex state BFS) -- reference earlier patterns
+
+## Pattern Comparisons
+
+When asked to compare, show side-by-side:
+- BFS vs DFS: when each applies, queue vs stack, shortest path vs exhaustive
+- Dijkstra vs Bellman-Ford: non-negative vs negative weights, complexity tradeoff
+- Kruskal's vs Prim's: edge-centric vs vertex-centric, when each is better

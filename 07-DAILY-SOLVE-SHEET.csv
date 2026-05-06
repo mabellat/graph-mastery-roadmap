@@ -1,0 +1,194 @@
+Day,Phase,Pattern,Problem,Difficulty,Type,Link,Status
+1,Foundation,Graph Representation,Find the Town Judge (997),Easy,New,https://leetcode.com/problems/find-the-town-judge/,Not Started
+1,Foundation,Graph Representation,Find Center of Star Graph (1791),Easy,New,https://leetcode.com/problems/find-center-of-star-graph/,Not Started
+2,Foundation,Graph Representation,Find if Path Exists in Graph (1971),Easy,New,https://leetcode.com/problems/find-if-path-exists-in-graph/,Not Started
+2,Foundation,Graph Representation,Path Crossing (1496),Easy,New,https://leetcode.com/problems/path-crossing/,Not Started
+3,Foundation,Graph Representation,Destination City (1436),Easy,New,https://leetcode.com/problems/destination-city/,Not Started
+3,Foundation,Graph Representation,Clone Graph (133),Medium,New,https://leetcode.com/problems/clone-graph/,Not Started
+3,Foundation,Graph Representation,Find the Town Judge (997),Easy,Review,https://leetcode.com/problems/find-the-town-judge/,
+4,Foundation,Graph Representation,Keys and Rooms (841),Medium,New,https://leetcode.com/problems/keys-and-rooms/,Not Started
+4,Foundation,Graph Representation,Graph Valid Tree (261),Medium,New,https://leetcode.com/problems/graph-valid-tree/,Not Started
+4,Foundation,Graph Representation,Find if Path Exists in Graph (1971),Easy,Review,https://leetcode.com/problems/find-if-path-exists-in-graph/,
+5,Foundation,Graph Representation,Number of Connected Components in an Undirected Graph (323),Medium,New,https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/,Not Started
+5,Foundation,Graph Representation,Evaluate Division (399),Medium,New,https://leetcode.com/problems/evaluate-division/,Not Started
+5,Foundation,Graph Representation,Clone Graph (133),Medium,Review,https://leetcode.com/problems/clone-graph/,
+6,Foundation,Graph Representation,All Paths From Source to Target (797),Medium,New,https://leetcode.com/problems/all-paths-from-source-to-target/,Not Started
+6,Foundation,Graph Representation,Find the Celebrity (277),Medium,New,https://leetcode.com/problems/find-the-celebrity/,Not Started
+6,Foundation,Graph Representation,Keys and Rooms (841),Medium,Review,https://leetcode.com/problems/keys-and-rooms/,
+7,Foundation,Graph Representation,Node With Highest Edge Score (2374),Medium,New,https://leetcode.com/problems/node-with-highest-edge-score/,Not Started
+7,Foundation,Graph Representation,Count the Number of Complete Components (2685),Medium,New,https://leetcode.com/problems/count-the-number-of-complete-components/,Not Started
+7,Foundation,Graph Representation,Evaluate Division (399),Medium,Review,https://leetcode.com/problems/evaluate-division/,
+8,Foundation,Graph Representation,Maximum Total Importance of Roads (2285),Medium,New,https://leetcode.com/problems/maximum-total-importance-of-roads/,Not Started
+8,Foundation,Graph Representation,Maximal Network Rank (1615),Medium,New,https://leetcode.com/problems/maximal-network-rank/,Not Started
+9,Foundation,BFS,Flood Fill (733),Easy,New,https://leetcode.com/problems/flood-fill/,Not Started
+9,Foundation,BFS,Nearest Exit from Entrance in Maze (1926),Medium,New,https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/,Not Started
+9,Foundation,Graph Representation,All Paths From Source to Target (797),Medium,Review,https://leetcode.com/problems/all-paths-from-source-to-target/,
+10,Foundation,BFS,Rotting Oranges (994),Medium,New,https://leetcode.com/problems/rotting-oranges/,Not Started
+10,Foundation,BFS,01 Matrix (542),Medium,New,https://leetcode.com/problems/01-matrix/,Not Started
+10,Foundation,BFS,Flood Fill (733),Easy,Review,https://leetcode.com/problems/flood-fill/,
+11,Foundation,BFS,Shortest Path in Binary Matrix (1091),Medium,New,https://leetcode.com/problems/shortest-path-in-binary-matrix/,Not Started
+11,Foundation,BFS,Open the Lock (752),Medium,New,https://leetcode.com/problems/open-the-lock/,Not Started
+11,Foundation,BFS,Rotting Oranges (994),Medium,Review,https://leetcode.com/problems/rotting-oranges/,
+12,Foundation,BFS,Minimum Knight Moves (1197),Medium,New,https://leetcode.com/problems/minimum-knight-moves/,Not Started
+12,Foundation,BFS,Snakes and Ladders (909),Medium,New,https://leetcode.com/problems/snakes-and-ladders/,Not Started
+13,Foundation,BFS,Jump Game IV (1345),Medium,New,https://leetcode.com/problems/jump-game-iv/,Not Started
+13,Foundation,BFS,Shortest Bridge (934),Medium,New,https://leetcode.com/problems/shortest-bridge/,Not Started
+13,Foundation,BFS,Open the Lock (752),Medium,Review,https://leetcode.com/problems/open-the-lock/,
+14,Foundation,BFS,Walls and Gates (286),Medium,New,https://leetcode.com/problems/walls-and-gates/,Not Started
+14,Foundation,BFS,Minimum Genetic Mutation (433),Medium,New,https://leetcode.com/problems/minimum-genetic-mutation/,Not Started
+14,Foundation,BFS,Shortest Path in Binary Matrix (1091),Medium,Review,https://leetcode.com/problems/shortest-path-in-binary-matrix/,
+15,Review,All Patterns,Review Day - revisit weak problems from Days 1-14,,Review,,
+16,Foundation,BFS,Map of Highest Peak (1765),Medium,New,https://leetcode.com/problems/map-of-highest-peak/,Not Started
+16,Foundation,BFS,K Highest Ranked Items Within a Price Range (2146),Medium,New,https://leetcode.com/problems/k-highest-ranked-items-within-a-price-range/,Not Started
+17,Foundation,BFS,As Far from Land as Possible (1162),Medium,New,https://leetcode.com/problems/as-far-from-land-as-possible/,Not Started
+17,Foundation,BFS,Pacific Atlantic Water Flow (417),Medium,New,https://leetcode.com/problems/pacific-atlantic-water-flow/,Not Started
+17,Foundation,BFS,Walls and Gates (286),Medium,Review,https://leetcode.com/problems/walls-and-gates/,
+18,Foundation,BFS,Detonate the Maximum Bombs (2101),Medium,New,https://leetcode.com/problems/detonate-the-maximum-bombs/,Not Started
+18,Foundation,BFS,Minimum Jumps to Reach Home (1654),Medium,New,https://leetcode.com/problems/minimum-jumps-to-reach-home/,Not Started
+19,Foundation,BFS,Binary Tree Right Side View (199),Medium,New,https://leetcode.com/problems/binary-tree-right-side-view/,Not Started
+19,Foundation,BFS,Even Odd Tree (1609),Medium,New,https://leetcode.com/problems/even-odd-tree/,Not Started
+19,Foundation,BFS,Pacific Atlantic Water Flow (417),Medium,Review,https://leetcode.com/problems/pacific-atlantic-water-flow/,
+20,Foundation,BFS,Find the Safest Path in a Grid (2812),Medium,New,https://leetcode.com/problems/find-the-safest-path-in-a-grid/,Not Started
+20,Foundation,BFS,Word Ladder (127),Hard,New,https://leetcode.com/problems/word-ladder/,Not Started
+21,Foundation,BFS,Bus Routes (815),Hard,New,https://leetcode.com/problems/bus-routes/,Not Started
+21,Foundation,BFS,Shortest Path to Get All Keys (864),Hard,New,https://leetcode.com/problems/shortest-path-to-get-all-keys/,Not Started
+21,Foundation,BFS,Word Ladder (127),Hard,Review,https://leetcode.com/problems/word-ladder/,
+22,Core,DFS,Island Perimeter (463),Easy,New,https://leetcode.com/problems/island-perimeter/,Not Started
+22,Core,DFS,Employee Importance (690),Medium,New,https://leetcode.com/problems/employee-importance/,Not Started
+23,Core,DFS,Number of Islands (200),Medium,New,https://leetcode.com/problems/number-of-islands/,Not Started
+23,Core,DFS,Max Area of Island (695),Medium,New,https://leetcode.com/problems/max-area-of-island/,Not Started
+23,Core,DFS,Island Perimeter (463),Easy,Review,https://leetcode.com/problems/island-perimeter/,
+24,Core,DFS,Surrounded Regions (130),Medium,New,https://leetcode.com/problems/surrounded-regions/,Not Started
+24,Core,DFS,Number of Provinces (547),Medium,New,https://leetcode.com/problems/number-of-provinces/,Not Started
+24,Core,DFS,Number of Islands (200),Medium,Review,https://leetcode.com/problems/number-of-islands/,
+25,Core,DFS,Number of Enclaves (1020),Medium,New,https://leetcode.com/problems/number-of-enclaves/,Not Started
+25,Core,DFS,Count Sub Islands (1905),Medium,New,https://leetcode.com/problems/count-sub-islands/,Not Started
+26,Core,DFS,Reorder Routes to Make All Paths Lead to City Zero (1466),Medium,New,https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/,Not Started
+26,Core,DFS,Path with Maximum Gold (1219),Medium,New,https://leetcode.com/problems/path-with-maximum-gold/,Not Started
+26,Core,DFS,Surrounded Regions (130),Medium,Review,https://leetcode.com/problems/surrounded-regions/,
+27,Core,DFS,Detect Cycles in 2D Grid (1559),Medium,New,https://leetcode.com/problems/detect-cycles-in-2d-grid/,Not Started
+27,Core,DFS,Number of Distinct Islands (694),Medium,New,https://leetcode.com/problems/number-of-distinct-islands/,Not Started
+28,Core,DFS,Time Needed to Inform All Employees (1376),Medium,New,https://leetcode.com/problems/time-needed-to-inform-all-employees/,Not Started
+28,Core,DFS,Minimum Number of Vertices to Reach All Nodes (1557),Medium,New,https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/,Not Started
+28,Core,DFS,Reorder Routes to Make All Paths Lead to City Zero (1466),Medium,Review,https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/,
+29,Core,DFS,Find Eventual Safe States (802),Medium,New,https://leetcode.com/problems/find-eventual-safe-states/,Not Started
+29,Core,DFS,Loud and Rich (851),Medium,New,https://leetcode.com/problems/loud-and-rich/,Not Started
+30,Review,All Patterns,Review Day - revisit weak problems from Days 15-29,,Review,,
+31,Core,DFS,Nested List Weight Sum (339),Medium,New,https://leetcode.com/problems/nested-list-weight-sum/,Not Started
+31,Core,DFS,Number of Closed Islands (1254),Medium,New,https://leetcode.com/problems/number-of-closed-islands/,Not Started
+32,Core,DFS,Word Search (79),Medium,New,https://leetcode.com/problems/word-search/,Not Started
+32,Core,DFS,Battleships in a Board (419),Medium,New,https://leetcode.com/problems/battleships-in-a-board/,Not Started
+32,Core,DFS,Find Eventual Safe States (802),Medium,Review,https://leetcode.com/problems/find-eventual-safe-states/,
+33,Core,DFS,Maximum Number of Fish in a Grid (2658),Medium,New,https://leetcode.com/problems/maximum-number-of-fish-in-a-grid/,Not Started
+33,Core,DFS,Find All Groups of Farmland (1992),Medium,New,https://leetcode.com/problems/find-all-groups-of-farmland/,Not Started
+34,Core,DFS,Longest Increasing Path in a Matrix (329),Hard,New,https://leetcode.com/problems/longest-increasing-path-in-a-matrix/,Not Started
+34,Core,DFS,Making A Large Island (827),Hard,New,https://leetcode.com/problems/making-a-large-island/,Not Started
+34,Core,DFS,Word Search (79),Medium,Review,https://leetcode.com/problems/word-search/,
+35,Core,Topological Sort,Verifying an Alien Dictionary (953),Easy,New,https://leetcode.com/problems/verifying-an-alien-dictionary/,Not Started
+35,Core,Topological Sort,Course Schedule (207),Medium,New,https://leetcode.com/problems/course-schedule/,Not Started
+36,Core,Topological Sort,Course Schedule II (210),Medium,New,https://leetcode.com/problems/course-schedule-ii/,Not Started
+36,Core,Topological Sort,Minimum Height Trees (310),Medium,New,https://leetcode.com/problems/minimum-height-trees/,Not Started
+36,Core,Topological Sort,Course Schedule (207),Medium,Review,https://leetcode.com/problems/course-schedule/,
+37,Core,Topological Sort,Parallel Courses (1136),Medium,New,https://leetcode.com/problems/parallel-courses/,Not Started
+37,Core,Topological Sort,Sequence Reconstruction (444),Medium,New,https://leetcode.com/problems/sequence-reconstruction/,Not Started
+38,Core,Topological Sort,Find All Possible Recipes from Given Supplies (2115),Medium,New,https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/,Not Started
+38,Core,Topological Sort,Course Schedule IV (1462),Medium,New,https://leetcode.com/problems/course-schedule-iv/,Not Started
+38,Core,Topological Sort,Course Schedule II (210),Medium,Review,https://leetcode.com/problems/course-schedule-ii/,
+39,Core,Topological Sort,All Ancestors of a Node in a DAG (2192),Medium,New,https://leetcode.com/problems/all-ancestors-of-a-node-in-a-directed-graph/,Not Started
+39,Core,Topological Sort,Minimum Fuel Cost to Report to the Capital (2477),Medium,New,https://leetcode.com/problems/minimum-fuel-cost-to-report-to-the-capital/,Not Started
+40,Core,Topological Sort,All Paths from Source Lead to Destination (1059),Medium,New,https://leetcode.com/problems/all-paths-from-source-lead-to-destination/,Not Started
+40,Core,Topological Sort,Alien Dictionary (269),Hard,New,https://leetcode.com/problems/alien-dictionary/,Not Started
+40,Core,Topological Sort,Parallel Courses (1136),Medium,Review,https://leetcode.com/problems/parallel-courses/,
+41,Core,Topological Sort,Parallel Courses III (2050),Hard,New,https://leetcode.com/problems/parallel-courses-iii/,Not Started
+41,Core,Union-Find,Redundant Connection (684),Medium,New,https://leetcode.com/problems/redundant-connection/,Not Started
+41,Core,Topological Sort,Alien Dictionary (269),Hard,Review,https://leetcode.com/problems/alien-dictionary/,
+42,Core,Union-Find,Most Stones Removed with Same Row or Column (947),Medium,New,https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/,Not Started
+42,Core,Union-Find,Satisfiability of Equality Equations (990),Medium,New,https://leetcode.com/problems/satisfiability-of-equality-equations/,Not Started
+43,Core,Union-Find,Accounts Merge (721),Medium,New,https://leetcode.com/problems/accounts-merge/,Not Started
+43,Core,Union-Find,Smallest String With Swaps (1202),Medium,New,https://leetcode.com/problems/smallest-string-with-swaps/,Not Started
+43,Core,Union-Find,Redundant Connection (684),Medium,Review,https://leetcode.com/problems/redundant-connection/,
+44,Core,Union-Find,Number of Operations to Make Network Connected (1319),Medium,New,https://leetcode.com/problems/number-of-operations-to-make-network-connected/,Not Started
+44,Core,Union-Find,Regions Cut By Slashes (959),Medium,New,https://leetcode.com/problems/regions-cut-by-slashes/,Not Started
+45,Review,All Patterns,Review Day - revisit weak problems from Days 30-44,,Review,,
+46,Core,Union-Find,Earliest Moment When Everyone Become Friends (1101),Medium,New,https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/,Not Started
+46,Core,Union-Find,Lexicographically Smallest Equivalent String (1061),Medium,New,https://leetcode.com/problems/lexicographically-smallest-equivalent-string/,Not Started
+47,Core,Union-Find,Count Unreachable Pairs of Nodes (2316),Medium,New,https://leetcode.com/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/,Not Started
+47,Core,Union-Find,Minimize Hamming Distance After Swap Operations (1722),Medium,New,https://leetcode.com/problems/minimize-hamming-distance-after-swap-operations/,Not Started
+47,Core,Union-Find,Accounts Merge (721),Medium,Review,https://leetcode.com/problems/accounts-merge/,
+48,Core,Union-Find,Longest Consecutive Sequence (128),Medium,New,https://leetcode.com/problems/longest-consecutive-sequence/,Not Started
+48,Core,Union-Find,Graph Connectivity With Threshold (1627),Medium,New,https://leetcode.com/problems/graph-connectivity-with-threshold/,Not Started
+49,Core,Union-Find,Remove Max Number of Edges to Keep Graph Fully Traversable (1579),Hard,New,https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/,Not Started
+49,Core,Union-Find,Number of Islands II (305),Hard,New,https://leetcode.com/problems/number-of-islands-ii/,Not Started
+49,Core,Union-Find,Longest Consecutive Sequence (128),Medium,Review,https://leetcode.com/problems/longest-consecutive-sequence/,
+50,Advanced,Shortest Path,Network Delay Time (743),Medium,New,https://leetcode.com/problems/network-delay-time/,Not Started
+50,Advanced,Shortest Path,Path With Minimum Effort (1631),Medium,New,https://leetcode.com/problems/path-with-minimum-effort/,Not Started
+51,Advanced,Shortest Path,Path with Maximum Probability (1514),Medium,New,https://leetcode.com/problems/path-with-maximum-probability/,Not Started
+51,Advanced,Shortest Path,Cheapest Flights Within K Stops (787),Medium,New,https://leetcode.com/problems/cheapest-flights-within-k-stops/,Not Started
+51,Advanced,Shortest Path,Network Delay Time (743),Medium,Review,https://leetcode.com/problems/network-delay-time/,
+52,Advanced,Shortest Path,Find the City With the Smallest Number of Neighbors at a Threshold Distance (1334),Medium,New,https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/,Not Started
+52,Advanced,Shortest Path,Number of Ways to Arrive at Destination (1976),Medium,New,https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/,Not Started
+53,Advanced,Shortest Path,The Maze (490),Medium,New,https://leetcode.com/problems/the-maze/,Not Started
+53,Advanced,Shortest Path,The Maze II (505),Medium,New,https://leetcode.com/problems/the-maze-ii/,Not Started
+53,Advanced,Shortest Path,Cheapest Flights Within K Stops (787),Medium,Review,https://leetcode.com/problems/cheapest-flights-within-k-stops/,
+54,Advanced,Shortest Path,Shortest Path with Alternating Colors (1129),Medium,New,https://leetcode.com/problems/shortest-path-with-alternating-colors/,Not Started
+54,Advanced,Shortest Path,Shortest Distance After Road Addition Queries (3243),Medium,New,https://leetcode.com/problems/shortest-distance-after-road-addition-queries-i/,Not Started
+55,Advanced,Shortest Path,Minimum Cost to Reach City With Discounts (2093),Medium,New,https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/,Not Started
+55,Advanced,Shortest Path,Minimum Cost to Buy Apples (2473),Medium,New,https://leetcode.com/problems/minimum-cost-to-buy-apples/,Not Started
+55,Advanced,Shortest Path,The Maze II (505),Medium,Review,https://leetcode.com/problems/the-maze-ii/,
+56,Advanced,Shortest Path,Number of Restricted Paths From First to Last Node (1786),Medium,New,https://leetcode.com/problems/number-of-restricted-paths-from-first-to-last-node/,Not Started
+56,Advanced,Shortest Path,Minimum Score of a Path Between Two Cities (2492),Medium,New,https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/,Not Started
+57,Advanced,Shortest Path,Shortest Path in a Grid with Obstacles Elimination (1293),Hard,New,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/,Not Started
+57,Advanced,Shortest Path,Design Graph With Shortest Path Calculator (2642),Hard,New,https://leetcode.com/problems/design-graph-with-shortest-path-calculator/,Not Started
+57,Advanced,Shortest Path,Number of Restricted Paths From First to Last Node (1786),Medium,Review,https://leetcode.com/problems/number-of-restricted-paths-from-first-to-last-node/,
+58,Advanced,Shortest Path,Minimum Obstacle Removal to Reach Corner (2290),Hard,New,https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/,Not Started
+58,Advanced,MST,Min Cost to Connect All Points (1584),Medium,New,https://leetcode.com/problems/min-cost-to-connect-all-points/,Not Started
+59,Advanced,MST,Connecting Cities With Minimum Cost (1135),Medium,New,https://leetcode.com/problems/connecting-cities-with-minimum-cost/,Not Started
+59,Advanced,MST,Swim in Rising Water (778),Hard,New,https://leetcode.com/problems/swim-in-rising-water/,Not Started
+59,Advanced,MST,Min Cost to Connect All Points (1584),Medium,Review,https://leetcode.com/problems/min-cost-to-connect-all-points/,
+60,Review,All Patterns,Review Day - revisit weak problems from Days 45-59,,Review,,
+61,Advanced,Bipartite,Is Graph Bipartite? (785),Medium,New,https://leetcode.com/problems/is-graph-bipartite/,Not Started
+61,Advanced,Bipartite,Possible Bipartition (886),Medium,New,https://leetcode.com/problems/possible-bipartition/,Not Started
+62,Advanced,Bipartite,Flower Planting With No Adjacent (1042),Medium,New,https://leetcode.com/problems/flower-planting-with-no-adjacent/,Not Started
+62,Advanced,Bipartite,Coloring A Border (1034),Medium,New,https://leetcode.com/problems/coloring-a-border/,Not Started
+62,Advanced,Bipartite,Is Graph Bipartite? (785),Medium,Review,https://leetcode.com/problems/is-graph-bipartite/,
+63,Advanced,Bipartite,Maximum Number of Accepted Invitations (1820),Medium,New,https://leetcode.com/problems/maximum-number-of-accepted-invitations/,Not Started
+63,Advanced,Advanced DFS,Minimum Time to Collect All Apples in a Tree (1443),Medium,New,https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree/,Not Started
+64,Advanced,Advanced DFS,Count Nodes With the Highest Score (2049),Medium,New,https://leetcode.com/problems/count-nodes-with-the-highest-score/,Not Started
+64,Advanced,Advanced DFS,Tree Diameter (1245),Medium,New,https://leetcode.com/problems/tree-diameter/,Not Started
+65,Advanced,Advanced DFS,Critical Connections in a Network (1192),Hard,New,https://leetcode.com/problems/critical-connections-in-a-network/,Not Started
+65,Advanced,Advanced DFS,Reconstruct Itinerary (332),Hard,New,https://leetcode.com/problems/reconstruct-itinerary/,Not Started
+65,Advanced,Advanced DFS,Minimum Time to Collect All Apples in a Tree (1443),Medium,Review,https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree/,
+66,Advanced,Grid / Implicit,Matrix Cells in Distance Order (1030),Easy,New,https://leetcode.com/problems/matrix-cells-in-distance-order/,Not Started
+66,Advanced,Grid / Implicit,Robot Return to Origin (657),Easy,New,https://leetcode.com/problems/robot-return-to-origin/,Not Started
+66,Advanced,Advanced DFS,Critical Connections in a Network (1192),Hard,Review,https://leetcode.com/problems/critical-connections-in-a-network/,
+67,Advanced,Grid / Implicit,Where Will the Ball Fall (1706),Medium,New,https://leetcode.com/problems/where-will-the-ball-fall/,Not Started
+67,Advanced,Grid / Implicit,Count Servers that Communicate (1267),Medium,New,https://leetcode.com/problems/count-servers-that-communicate/,Not Started
+68,Advanced,Grid / Implicit,Shortest Path in a Hidden Grid (1778),Medium,New,https://leetcode.com/problems/shortest-path-in-a-hidden-grid/,Not Started
+68,Advanced,Grid / Implicit,Minimum Path Cost in a Grid (2304),Medium,New,https://leetcode.com/problems/minimum-path-cost-in-a-grid/,Not Started
+68,Advanced,Grid / Implicit,Where Will the Ball Fall (1706),Medium,Review,https://leetcode.com/problems/where-will-the-ball-fall/,
+69,Advanced,Grid / Implicit,Check if There is a Valid Path in a Grid (1391),Medium,New,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid/,Not Started
+69,Advanced,Grid / Implicit,Maximum Star Sum of a Graph (2497),Medium,New,https://leetcode.com/problems/maximum-star-sum-of-a-graph/,Not Started
+70,Advanced,Grid / Implicit,Minimum Cost Homecoming of a Robot in a Grid (2087),Medium,New,https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid/,Not Started
+70,Advanced,Grid / Implicit,Minesweeper (529),Medium,New,https://leetcode.com/problems/minesweeper/,Not Started
+70,Advanced,Grid / Implicit,Minimum Path Cost in a Grid (2304),Medium,Review,https://leetcode.com/problems/minimum-path-cost-in-a-grid/,
+71,Advanced,Grid / Implicit,Check if Move is Legal (1958),Medium,New,https://leetcode.com/problems/check-if-move-is-legal/,Not Started
+71,Advanced,Grid / Implicit,Knight Probability in Chessboard (688),Medium,New,https://leetcode.com/problems/knight-probability-in-chessboard/,Not Started
+72,Advanced,Grid / Implicit,Out of Boundary Paths (576),Medium,New,https://leetcode.com/problems/out-of-boundary-paths/,Not Started
+72,Advanced,Grid / Implicit,Delete Nodes And Return Forest (1110),Medium,New,https://leetcode.com/problems/delete-nodes-and-return-forest/,Not Started
+72,Advanced,Grid / Implicit,Knight Probability in Chessboard (688),Medium,Review,https://leetcode.com/problems/knight-probability-in-chessboard/,
+73,Advanced,Grid / Implicit,Minimum Path Sum (64),Medium,New,https://leetcode.com/problems/minimum-path-sum/,Not Started
+73,Advanced,Grid / Implicit,Unique Paths (62),Medium,New,https://leetcode.com/problems/unique-paths/,Not Started
+74,Advanced,Grid / Implicit,Unique Paths II (63),Medium,New,https://leetcode.com/problems/unique-paths-ii/,Not Started
+74,Advanced,Grid / Implicit,Word Search II (212),Hard,New,https://leetcode.com/problems/word-search-ii/,Not Started
+74,Advanced,Grid / Implicit,Minimum Path Sum (64),Medium,Review,https://leetcode.com/problems/minimum-path-sum/,
+75,Mastery,All Patterns,Final Review - re-solve hardest problems from each pattern,,Review,,
+37,Foundation,BFS,Average of Levels in Binary Tree (637),Easy,New,https://leetcode.com/problems/average-of-levels-in-binary-tree/,Not Started
+38,Foundation,BFS,Maximum Width of Binary Tree (662),Medium,New,https://leetcode.com/problems/maximum-width-of-binary-tree/,Not Started
+39,Foundation,BFS,N-ary Tree Level Order Traversal (429),Medium,New,https://leetcode.com/problems/n-ary-tree-level-order-traversal/,Not Started
+39,Foundation,BFS,Stepping Numbers (1215),Medium,New,https://leetcode.com/problems/stepping-numbers/,Not Started
+33,Core,DFS,Kill Process (582),Medium,New,https://leetcode.com/problems/kill-process/,Not Started
+35,Core,DFS,All Nodes Distance K in Binary Tree (863),Medium,New,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/,Not Started
+35,Core,DFS,Distribute Coins in Binary Tree (979),Medium,New,https://leetcode.com/problems/distribute-coins-in-binary-tree/,Not Started
+36,Core,DFS,Walking Robot Simulation (874),Medium,New,https://leetcode.com/problems/walking-robot-simulation/,Not Started
+8,Foundation,Graph Representation,Number of Nodes in the Sub-Tree With the Same Label (1519),Medium,New,https://leetcode.com/problems/number-of-nodes-in-the-sub-tree-with-the-same-label/,Not Started
+9,Foundation,Graph Representation,Count Pairs of Connectable Servers (3067),Medium,New,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network/,Not Started

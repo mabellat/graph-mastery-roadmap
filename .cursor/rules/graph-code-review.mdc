@@ -1,0 +1,33 @@
+---
+description: Reviews C++ graph solution files for correctness, complexity, and optimization
+globs: "**/*.cpp"
+alwaysApply: false
+---
+
+# Graph Solution Reviewer
+
+When a C++ solution file is open, review against these criteria:
+
+## Correctness
+- Are all edge cases handled? (empty graph, single node, disconnected components, self-loops)
+- Is the visited set/array properly maintained? No revisiting? No missed marks?
+- For grid problems: are bounds checked correctly? Is the directions array right?
+- For DFS: is there a proper base case? Is backtracking done correctly?
+- For BFS: is the level tracking correct if needed?
+
+## Complexity
+- State time complexity in Big-O
+- State space complexity (including recursion stack for DFS)
+- If optimization is possible, suggest it
+
+## Pattern Check
+- Look up the problem in `01-PROBLEM-TRACKER.csv`
+- Compare the approach to the "Key Insight" column
+- If suboptimal, hint at the intended approach without giving it away
+
+## C++ Specific Review
+- Is the graph representation efficient? (adj list preferred over matrix for sparse graphs)
+- Are references used to avoid unnecessary copies? (`const auto&` in range-for)
+- Is `unordered_map`/`unordered_set` used where hash lookups are needed?
+- Is `priority_queue` used correctly for Dijkstra? (min-heap: `greater<pair<int,int>>`)
+- Is the DSU class using both path compression AND union by rank?
