@@ -241,20 +241,192 @@ Cover these themes:
 
 ## 5. Projects & Resume
 
-### What Makes a Strong Resume for Internships
-- **2-3 substantial projects** (not just coursework)
-- **Quantify impact** wherever possible ("reduced latency by 40%")
-- **Tech stack variety** -- show you can learn
-- **One deployed project** -- a live URL beats everything
+### Your 4-Project Portfolio Plan
 
-### Project Ideas That Stand Out
-| Project Type | Example | Why It's Good |
-|-------------|---------|---------------|
-| Full-stack web app | Task management with real-time updates | Shows end-to-end thinking |
-| Systems project | Build a mini database or key-value store | Shows low-level understanding |
-| Data pipeline | Real-time data processing with Kafka/Spark | Shows scale thinking |
-| Open source contribution | Contribute to a popular repo | Shows collaboration |
-| CLI tool / Developer tool | A useful dev productivity tool | Shows practical problem-solving |
+All projects use free tools only. Tech stack: **Python FastAPI + React + Supabase + Railway + Vercel**.
+
+---
+
+#### Project 1: URL Shortener with Analytics (Simple | Weekends 1-5)
+
+A Bitly clone -- paste a long URL, get a short one, and see click analytics (geographic data, device breakdown, referrer tracking, time-of-day patterns).
+
+**Why:** This IS a system design interview question. Building it means you discuss it from experience.
+
+**API Endpoints (FastAPI):**
+- `POST /api/shorten` -- takes long URL, returns short code
+- `GET /{short_code}` -- redirects to original URL + logs click
+- `GET /api/stats/{code}` -- returns analytics data
+- `GET /api/links` -- list all shortened links
+
+**Database Tables (Supabase PostgreSQL):**
+- `urls` table: id, short_code, original_url, created_at, click_count
+- `clicks` table: id, url_id (FK), clicked_at, referrer, user_agent, country, ip_hash
+
+**Architecture:**
+- Frontend (Vercel): React app with shorten page + analytics dashboard (Chart.js)
+- Backend (Railway): FastAPI handles shortening, redirects, click logging
+- Database (Supabase): PostgreSQL for URLs and click events
+
+**Free Stack:**
+| Layer | Tool | Cost |
+|-------|------|------|
+| Backend | Python + FastAPI | Free |
+| Frontend | React + Chart.js | Free |
+| Database | Supabase PostgreSQL | Free (500MB) |
+| Deploy Backend | Railway | Free ($5 credit) |
+| Deploy Frontend | Vercel | Free |
+
+**Interview talking points:**
+- "How do you generate short codes?" (base62 encoding, collision handling)
+- "How do you handle collisions?" (retry with new code or append random suffix)
+- "How would you scale to 1M requests/day?" (Redis cache, read replicas, CDN)
+- "How do you track analytics without slowing redirects?" (async logging)
+
+**Build timeline:**
+| Weekend | What You Build | Result |
+|---------|---------------|--------|
+| 1 | FastAPI setup, `/shorten` + `/{code}` redirect, Supabase connection | Links work, redirects work |
+| 2 | Click logging (referrer, device, country), `/stats` endpoint | Analytics data collecting |
+| 3 | React frontend -- shorten page + link list | Usable UI |
+| 4 | Analytics dashboard with charts (Chart.js) | Visual stats |
+| 5 | Deploy to Railway + Vercel, README, polish | Live on the internet |
+
+---
+
+#### Project 2: Real-Time Collaborative Markdown Editor (Medium | Weekends 6-10)
+
+Google Docs but for Markdown. Multiple users edit the same document simultaneously, see each other's cursors, and changes sync in real-time.
+
+**Why:** WebSockets, conflict resolution, and real-time sync are real engineering problems -- not just CRUD. A live demo in an interview is jaw-dropping.
+
+**Key Technical Concepts:**
+- WebSocket rooms for real-time communication
+- Operational Transform (OT) or CRDT for conflict resolution
+- Cursor presence (showing other users' cursor positions)
+- Document persistence and version history
+
+**Free Stack:**
+| Layer | Tool | Cost |
+|-------|------|------|
+| Backend | FastAPI + WebSockets (built-in) | Free |
+| Frontend | React + markdown renderer | Free |
+| Database | Supabase (save documents) | Free |
+| Real-time | FastAPI WebSocket rooms | Free |
+| Deploy | Railway + Vercel | Free |
+
+**Interview talking points:**
+- "How do you handle two users editing the same line?" (OT/CRDT)
+- "What happens when a user goes offline and comes back?" (state reconciliation)
+- "How would you add version history?" (event sourcing / snapshots)
+- "How would you scale this to 10,000 concurrent documents?" (sharded WebSocket servers)
+
+**Build timeline:**
+| Weekend | What You Build |
+|---------|---------------|
+| 6 | FastAPI WebSocket server, basic message passing between clients |
+| 7 | React markdown editor with live preview, WebSocket connection |
+| 8 | Multi-user sync, cursor presence, conflict handling |
+| 9 | Document saving/loading from Supabase, document list page |
+| 10 | Deploy, polish, README |
+
+---
+
+#### Project 3: AI-Powered Code Review Bot (Complex | Weekends 11-14)
+
+A GitHub bot that automatically reviews pull requests using an LLM. Install it on any GitHub repo, someone opens a PR, the bot reads the diff, and posts review comments (security issues, bugs, style suggestions).
+
+**Why:** This is a developer tool -- engineers interviewing you will immediately respect it. Shows GitHub API, webhooks, AI integration, and async processing. More practical than the chatbot/FAQ generator projects most students build.
+
+**How It Works:**
+1. You install the bot on a GitHub repo (as a GitHub App)
+2. Someone opens a PR
+3. GitHub sends a webhook to your FastAPI server
+4. Server fetches the PR diff via GitHub API
+5. Diff is sent to an LLM (Google Gemini free tier) with a review prompt
+6. Bot posts review comments directly on the PR
+
+**Architecture:**
+- GitHub sends webhook -> FastAPI (Railway) -> Gemini API -> GitHub API (post comments)
+
+**Free Stack:**
+| Layer | Tool | Cost |
+|-------|------|------|
+| Backend | FastAPI (webhook receiver) | Free |
+| LLM | Google Gemini API (free: 60 req/min) | Free |
+| GitHub | GitHub App + Webhooks | Free |
+| Hosting | Railway (always-on for webhooks) | Free ($5 credit) |
+
+**Interview talking points:**
+- "How do you handle large diffs that exceed token limits?" (chunking by file, summarization)
+- "How do you avoid hallucinated or incorrect reviews?" (prompt engineering, confidence thresholds, human-in-the-loop)
+- "How would you scale this for 1000 repos?" (job queue + worker pool, rate limiting)
+- "What about security -- are you sending proprietary code to an LLM?" (self-hosted models, data privacy policies)
+
+**Build timeline:**
+| Weekend | What You Build |
+|---------|---------------|
+| 11 | GitHub App setup, webhook receiver in FastAPI, parse PR events |
+| 12 | Fetch diffs via GitHub API, send to Gemini, get review back |
+| 13 | Post review comments on PR via GitHub API, handle edge cases |
+| 14 | Deploy, test on real repos, README, polish |
+
+---
+
+#### Project 4: Open Source Contribution (Ongoing, Anytime)
+
+Not a project you build -- a project you contribute to. This shows you can read other people's code (90% of the actual job), work with a team, and follow contribution guidelines.
+
+**Where to contribute:**
+| Repo | Why | Difficulty |
+|------|-----|-----------|
+| FastAPI | You already know it | Medium |
+| Supabase | You're using it | Medium |
+| freeCodeCamp | Great for first-timers | Easy |
+| Any tool you use daily | You understand the pain points | Varies |
+| USC open-source projects | Networking + contribution | Easy |
+
+**How to start:**
+1. Pick a repo you actually use
+2. Look for "good first issue" labels
+3. Fix a bug or improve docs (docs PRs count!)
+4. Get 1-2 merged PRs before interview season
+
+**Goal:** 1-2 merged PRs by October 2026.
+
+---
+
+### What Your Portfolio Tells an Interviewer
+
+| Project | Signal |
+|---------|--------|
+| URL Shortener | "Can build products end-to-end, understands system design" |
+| Collab Editor | "Understands real-time systems, WebSockets, conflict resolution" |
+| Code Review Bot | "Can integrate AI into practical tools, understands webhooks and APIs" |
+| Open Source | "Can read and contribute to existing codebases, works with teams" |
+
+### Free Deployment Cheat Sheet
+
+| Service | Best For | Free Tier |
+|---------|----------|-----------|
+| Vercel | Frontend / Next.js | 100GB bandwidth, serverless functions |
+| Railway | Backend + databases | $5/month free credit |
+| Render | Full-stack apps | Free web services (cold starts after 15 min idle) |
+| Supabase | Database + Auth + Storage | 500MB DB, 1GB storage, 50K auth users |
+| Cloudflare Pages | Static sites | Unlimited bandwidth |
+| Firebase | Auth + Realtime DB | Generous free tier |
+| Neon | Serverless PostgreSQL | 0.5GB free |
+
+**Warning:** Vercel and Railway have shifted away from unlimited free tiers in 2026. Set spending caps to avoid surprise bills.
+
+### What NOT to Build
+- Todo apps (overdone, no depth)
+- Weather apps (API call + display, too simple)
+- Portfolio websites (not a "project")
+- Exact tutorial clones (interviewers can tell)
+- Anything you can't explain line by line
+
+---
 
 ### Resume Format Tips
 - **One page only** (even with MS degree)
@@ -262,6 +434,8 @@ Cover these themes:
 - **Skills section** with languages, frameworks, tools
 - **Projects with bullet points:** What you built, what tech you used, what the result was
 - Use action verbs: "Built," "Designed," "Implemented," "Optimized," "Reduced"
+- **Quantify impact** wherever possible ("reduced latency by 40%", "handles 1000 req/sec")
+- **Include live URLs** for deployed projects
 
 ### Resume Resources
 | Resource | Link |
@@ -275,25 +449,30 @@ Cover these themes:
 ## 6. Month-by-Month Timeline
 
 ### May - July 2026: Foundation Phase
-| Week | Focus | Goal |
-|------|-------|------|
-| May W3-4 | Graph roadmap (Days 8-20) | BFS/DFS mastery |
-| Jun W1-2 | Graph roadmap (Days 21-35) | DFS, Topo Sort |
-| Jun W3-4 | Graph roadmap (Days 36-50) | Union-Find, Shortest Path |
-| Jul W1-2 | Graph roadmap (Days 51-65) | MST, Bipartite, Advanced |
-| Jul W3-4 | Graph roadmap (Days 66-75) + review | Complete 150 graph problems |
 
-**Side tasks:** Start 1 project, set up resume draft
+**Weekdays (evenings):** Graph roadmap + LeetCode
+**Weekends (6-8 hrs):** Project building
 
-### August 2026: Expand DSA
-| Week | Focus | Goal |
-|------|-------|------|
-| Aug W1 | Arrays & Two Pointers | 15 problems |
-| Aug W2 | Sliding Window & Prefix Sum | 15 problems |
-| Aug W3 | Hashing & Strings | 15 problems |
-| Aug W4 | Sorting, Binary Search intro | 15 problems |
+| Week | Weekday Focus | Weekend Project |
+|------|--------------|-----------------|
+| May W3-4 | Graph roadmap (Days 8-20): BFS/DFS | Project 1: URL Shortener (setup + API) |
+| Jun W1 | Graph roadmap (Days 21-28): DFS deep | Project 1: Click logging + analytics |
+| Jun W2 | Graph roadmap (Days 28-35): Topo Sort | Project 1: React frontend |
+| Jun W3 | Graph roadmap (Days 36-42): Union-Find | Project 1: Dashboard + deploy |
+| Jun W4 | Graph roadmap (Days 43-50): Shortest Path | Project 1: Polish. **SHIP IT.** |
+| Jul W1 | Graph roadmap (Days 51-57): MST | Project 2: Collab Editor (WebSocket server) |
+| Jul W2 | Graph roadmap (Days 58-63): Advanced DFS | Project 2: React editor + live preview |
+| Jul W3 | Graph roadmap (Days 64-70): Grid/Implicit | Project 2: Multi-user sync + deploy |
+| Jul W4 | Graph roadmap (Days 71-75): Final review | Project 2: Polish. **SHIP IT.** |
+| Aug W1 | Arrays & Two Pointers (15 problems) | Project 3: Code Review Bot (GitHub App + webhook) |
+| Aug W2 | Sliding Window & Prefix Sum (15 problems) | Project 3: Gemini integration + PR comments |
+| Aug W3 | Hashing & Strings (15 problems) | Project 3: Edge cases + deploy. **SHIP IT.** |
+| Aug W4 | Sorting, Binary Search intro (15 problems) | Open source: find repo + first PR |
 
-**Side tasks:** Polish resume, start applying to early-bird postings, project #1 done
+**Milestones:**
+- End of June: URL Shortener live and deployed
+- End of July: Collab Editor live and deployed, 150 graph problems done
+- End of August: Code Review Bot shipped, 60 array/string problems done, resume polished, applications begin
 
 ### September 2026: Trees + DP Start
 | Week | Focus | Goal |
@@ -463,14 +642,34 @@ Cover these themes:
 
 ## Final Checklist Before Interview Season
 
-- [ ] 300+ LeetCode problems solved across all patterns
+### DSA
+- [ ] 150 graph problems completed (75-day roadmap)
+- [ ] 150+ problems across arrays, strings, trees, DP, binary search
 - [ ] Can solve most Mediums in 20-25 min, most Hards in 35-40 min
-- [ ] 6-8 behavioral STAR stories prepared and practiced out loud
-- [ ] System design: can discuss 3-4 common designs with tradeoffs
-- [ ] Resume polished, 1 page, with 2-3 strong projects
-- [ ] 5+ mock interviews completed (coding + behavioral)
-- [ ] Applied to 50+ companies
 - [ ] Can explain thought process clearly while solving problems
+
+### Projects
+- [ ] URL Shortener with Analytics -- deployed and live
+- [ ] Real-Time Collaborative Markdown Editor -- deployed and live
+- [ ] AI-Powered Code Review Bot -- deployed and working on real repos
+- [ ] 1-2 merged open source PRs
+- [ ] Can explain every design decision in each project for 20+ minutes
+
+### Behavioral
+- [ ] 6-8 STAR stories prepared and practiced out loud
+- [ ] Stories tailored for top 5 target companies
+- [ ] 3+ mock behavioral interviews completed
+
+### System Design
+- [ ] Can discuss 3-4 common designs with tradeoffs
+- [ ] Can draw architecture diagrams on a whiteboard
+- [ ] Read at least 5 chapters of Alex Xu's System Design Interview
+
+### Applications
+- [ ] Resume polished, 1 page, with 3 strong deployed projects
+- [ ] Applied to 50+ companies
+- [ ] 5+ mock coding interviews completed
+- [ ] USC career fair attended
 
 ---
 
